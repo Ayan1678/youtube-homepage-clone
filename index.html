@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+
+        /* Header */
+        .header {
+            background: #fff;
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: red;
+        }
+
+        .search-bar {
+            flex: 1;
+            display: flex;
+            max-width: 500px;
+            margin: 0 20px;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-right: none;
+            border-radius: 20px 0 0 20px;
+            outline: none;
+        }
+
+        .search-bar button {
+            padding: 8px 15px;
+            border: 1px solid #ccc;
+            background: #f1f1f1;
+            border-radius: 0 20px 20px 0;
+            cursor: pointer;
+        }
+
+        /* Video grid */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 16px;
+            padding: 20px;
+        }
+
+        .video-card {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .thumb {
+            background: #ccc;
+            width: 100%;
+            aspect-ratio: 16/9;
+            border-radius: 6px;
+            animation: shimmer 1.5s infinite linear;
+        }
+
+        @keyframes shimmer {
+            0% { background-color: #ddd; }
+            50% { background-color: #ccc; }
+            100% { background-color: #ddd; }
+        }
+
+        .video-title {
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .search-bar {
+                display: none;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">YouTube Clone</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <button>🔍</button>
+        </div>
+    </header>
+
+    <main class="video-grid">
+        <!-- Placeholder video cards -->
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Placeholder Video Title</div>
+        </div>
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Another Placeholder</div>
+        </div>
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Third Placeholder</div>
+        </div>
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Fourth Placeholder</div>
+        </div>
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Fifth Placeholder</div>
+        </div>
+        <div class="video-card">
+            <div class="thumb"></div>
+            <div class="video-title">Sixth Placeholder</div>
+        </div>
+    </main>
+
+</body>
+</html>
